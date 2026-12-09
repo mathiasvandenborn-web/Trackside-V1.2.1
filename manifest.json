@@ -1,0 +1,11 @@
+{
+  "name": "Trackside V1.2 — Spatial Engine Audio",
+  "short_name": "Trackside",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "orientation": "portrait",
+  "description": "Offline-ready spatial racing audio simulation"
+}
